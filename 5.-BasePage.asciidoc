@@ -1,7 +1,7 @@
 This is what your BasePage must do (TestWeb/App_Code/BasePage.cs):
 
 
-. Expose the IMessageBox to the descendents --it goes to the MasterPage to look for it ;)
+. Exposes the IMessageBox at the MasterPage to the descendents ;)
 
         /// <summary>
         /// Gets the message box.
@@ -28,7 +28,7 @@ This is what your BasePage must do (TestWeb/App_Code/BasePage.cs):
         }
 
 
-. Register to the component's events 
+. Registers to the IMessageBox events at the MasterPage 
 
         /// <summary>
         /// Raises the <see cref="E:System.Web.UI.Page.InitComplete" /> event after page initialization.
@@ -38,11 +38,12 @@ This is what your BasePage must do (TestWeb/App_Code/BasePage.cs):
         {
             if (null != this.MessageBox)
                 this.MessageBox.ResponseMessageBox += new MessageBoxEventHandler(OnResponseMessageBox);
+
             base.OnInitComplete(e);
         }
 
 
-. Expose the events of the component to the descendents
+. Exposes a function to descendents to manage the captured events
 
         /// <summary>
         /// Called when [response message box].
