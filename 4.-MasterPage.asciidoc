@@ -1,38 +1,43 @@
 The MasterPage does the following:
 
-Includes the component
+. Includes the component
 
+    <asp:UpdatePanel ID="upMessages" runat="server" UpdateMode="Conditional">
+        <contenttemplate>
+            <ctrls:ucMessageBox ID="ctlMessageBox" runat="server" Visible="false" OnResponse="ctlMessageBox_OnResponse" />
+        </contenttemplate>
+    </asp:UpdatePanel>
 
-Declares the same events to forward them 
+. Declares the same events to forward them 
 
-/// <summary>
-/// The message box OnResponse CommandEventHandler
-/// </summary>
-public delegate MessageBoxEventHandler OnResponseMessageBox(object sender, MessageBoxEventArgs e);
+    /// <summary>
+    /// The message box OnResponse CommandEventHandler
+    /// </summary>
+    public delegate MessageBoxEventHandler OnResponseMessageBox(object sender, MessageBoxEventArgs e);
 
-/// <summary>
-/// The message box response event
-/// </summary>
-public event MessageBoxEventHandler ResponseMessageBox;
+    /// <summary>
+    /// The message box response event
+    /// </summary>
+    public event MessageBoxEventHandler ResponseMessageBox;
 
-Handles the component events and forward them (to pages (System.Web.UI.Page), see 5 in this wiki)
+. Handles the component events and forward them (to pages (System.Web.UI.Page), see 5 in this wiki)
 
-/// <summary>
-/// Handles the OnResponse event of the ctlMessageBox control.
-/// </summary>
-/// <param name="sender">The event source</param>
-/// <param name="e">The instance of <see cref="Expectra.Framework.UI.MessageBoxEventArgs"/> with the event data.</param>
-protected void ctlMessageBox_OnResponse(object sender, MessageBoxEventArgs e)
-{
-    if (null != this.ResponseMessageBox)
+    /// <summary>
+    /// Handles the OnResponse event of the ctlMessageBox control.
+    /// </summary>
+    /// <param name="sender">La fuente del evento</param>
+    /// <param name="e">La instancia de <see cref="FW.UI.MessageBoxEventArgs"/> que contiene los datos del evento.</param>
+    protected void ctlMessageBox_OnResponse(object sender, MessageBoxEventArgs e)
     {
-        this.ResponseMessageBox(
-            sender,
-            e);
+        if (null != this.ResponseMessageBox)
+        {
+            this.ResponseMessageBox(
+                sender,
+                e);
+        }
+        else
+        {
+            // Loosing the user response
+        }
     }
-    else
-    {
-        // Loosing the user response
-    }
-}
 
