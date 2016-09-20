@@ -2,7 +2,7 @@ Voila !
 
 Your pages can just do this:
 
-. Show a MessageBox, in WinForms style
+. Show a MessageBox, in WinForms style ;)
 
     protected void btn_OK_Click(object sender, EventArgs e)
     {
