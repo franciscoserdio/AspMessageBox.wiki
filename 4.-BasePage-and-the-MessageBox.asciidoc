@@ -3,9 +3,7 @@ Expose the IMessageBox to the descendents --it goes to the MasterPage to look fo
 Register to the component's events 
 Expose the events of the component to the descendents
 
-+
-    public class BasePage : Page
-    {
+
         /// <summary>
         /// Gets the message box.
         /// </summary>
@@ -49,5 +47,3 @@ Expose the events of the component to the descendents
         protected virtual void OnResponseMessageBox(object sender, MessageBoxEventArgs e)
         {
         }
-    }
-+
