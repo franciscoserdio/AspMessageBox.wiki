@@ -1,4 +1,6 @@
-== This is the IMessageBox interface
+== This is the IMessageBox interface. 
+To simplify, there is only included the documentation for the function with all parameters. 
+
 
     /// <summary>
     /// Interface to implement in objects dedicated to show message box
@@ -7,7 +9,7 @@
     {
 
         /// <summary>
-        /// Show a message to the user with type 'messageType'
+        /// Show a message to the user
         /// </summary>
         /// <param name="messageBoxKey">The message box key to receive in the response event.</param>
         /// <param name="message">The message to show</param>
