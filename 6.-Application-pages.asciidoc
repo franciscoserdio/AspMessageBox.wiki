@@ -4,12 +4,11 @@ Your pages can just do this:
 
 . Show a MessageBox, in WinForms style ;)
 
-    protected void btn_OK_Click(object sender, EventArgs e)
+    protected void btn_Action_1_Click(object sender, EventArgs e)
     {
-        this.txt_response.Text = string.Empty;
         this.MessageBox.ShowMessage(
-            messageBoxKey: "A key to indentify the message",
-            message: "A message to the user",
+            messageBoxKey: "ACTION_1_key",
+            message: "Message to user for Action 1",
             messageType: MessageBoxType.Information, 
             buttons: MessageBoxButtons.OK);
     }
