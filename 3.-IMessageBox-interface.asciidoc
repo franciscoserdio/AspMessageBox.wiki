@@ -1,13 +1,6 @@
 == This is the IMessageBox interface
 
-/// <summary>
-/// Show a message to the user with type 'messageType'
-/// </summary>
-/// <param name="messageBoxKey">The message box key to receive in the response event.</param>
-/// <param name="message">The message to show</param>
-/// <param name="title">The title of the message</param>
-/// <param name="messageType">The type of the message</param>
-/// <param name="buttons">The buttons to answer the message</param>
+
 void ShowMessage(string message);
 void ShowMessage(string messageBoxKey, string message);
 void ShowMessage(string messageBoxKey, string message, MessageBoxButtons buttons);
@@ -18,7 +11,4 @@ void ShowMessage(string messageBoxKey, string message, MessageBoxType messageTyp
 void ShowMessage(string messageBoxKey, string message, string title, MessageBoxType messageType);
 void ShowMessage(string messageBoxKey, string message, string title, MessageBoxType messageType, MessageBoxButtons buttons);
 
-/// <summary>
-/// The message box response event
-/// </summary>
 event MessageBoxEventHandler ResponseMessageBox;
