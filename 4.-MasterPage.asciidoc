@@ -1,7 +1,7 @@
 The MasterPage does the following:
 
 . Includes the component
-
+++
 <%@ Register Src="~/Controls/MessageBox.ascx" TagName="ucMessageBox" TagPrefix="ctrls" %>
 <asp:UpdatePanel ID="upMessages" runat="server" UpdateMode="Conditional">
     <contenttemplate>
