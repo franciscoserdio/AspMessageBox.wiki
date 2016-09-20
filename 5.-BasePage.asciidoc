@@ -38,7 +38,6 @@ This is what your BasePage must do (TestWeb/App_Code/BasePage.cs):
         {
             if (null != this.MessageBox)
                 this.MessageBox.ResponseMessageBox += new MessageBoxEventHandler(OnResponseMessageBox);
-
             base.OnInitComplete(e);
         }
 
