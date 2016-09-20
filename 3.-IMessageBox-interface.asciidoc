@@ -1,6 +1,6 @@
 == This is the IMessageBox interface
 
-
+{
 void ShowMessage(string message);
 void ShowMessage(string messageBoxKey, string message);
 void ShowMessage(string messageBoxKey, string message, MessageBoxButtons buttons);
@@ -12,3 +12,4 @@ void ShowMessage(string messageBoxKey, string message, string title, MessageBoxT
 void ShowMessage(string messageBoxKey, string message, string title, MessageBoxType messageType, MessageBoxButtons buttons);
 
 event MessageBoxEventHandler ResponseMessageBox;
+}
