@@ -3,6 +3,7 @@ This is what your BasePage must do:
 * * Register to the component's events 
 * * Expose the events of the component to the descendents
 
+
 public class BasePage : Page
     {
         /// <summary>
