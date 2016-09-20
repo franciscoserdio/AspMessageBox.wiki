@@ -1,0 +1,6 @@
+=== These are the basics for this design:
+
+* Isolate the component behavior with an Interface
+* Implement the interface in your Master Page
+* Create a component for the GUI staff and place it at the Master Page
+* Allow your pages to access the component at the Master Page
