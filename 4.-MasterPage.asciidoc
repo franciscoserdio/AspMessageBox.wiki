@@ -2,12 +2,6 @@ The MasterPage does the following:
 
 Includes the component
 
-<asp:UpdatePanel ID="upMessages" runat="server" UpdateMode="Conditional">
-    <contenttemplate>
-        <ctrls:ucMessageBox ID="ctlMessageBox" runat="server" Visible="false" OnResponse="ctlMessageBox_OnResponse" />
-    </contenttemplate>
-</asp:UpdatePanel>
-
 
 Declares the same events to forward them 
 
