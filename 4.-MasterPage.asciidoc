@@ -1,0 +1,5 @@
+The MasterPage does the following:
+
+. Includes the component. . 
+. Catch the component events
+. Declare events to forward them (to pages, see 5 in this wiki)
