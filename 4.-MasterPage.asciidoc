@@ -1,5 +1,5 @@
 The MasterPage does the following:
 
-. Includes the component. . 
-. Catch the component events
-. Declare events to forward them (to pages, see 5 in this wiki)
+. Includes the component
+. Handles the component events
+. Declare the same events to forward them (to pages (System.Web.UI.Page), see 5 in this wiki)
