@@ -1,10 +1,5 @@
 == This is the IMessageBox interface
 
-/// <summary>
-    /// Interface to implement in objects dedicated to show message box
-    /// </summary>
-    public interface IMessageBox
-    {
         /// <summary>
         /// Show a message to the user
         /// </summary>
@@ -118,4 +113,3 @@
         /// The message box response event
         /// </summary>
         event MessageBoxEventHandler ResponseMessageBox;
-    }
