@@ -25,3 +25,5 @@ Your pages can just do this:
         //TODO: This is suitable for a table driven method. This is only one example
         this.txt_response.Text = string.Format("MessageBoxKey: {0}. Response: {1}", e.MessageBoxKey, e.Response);
     }
+
+
