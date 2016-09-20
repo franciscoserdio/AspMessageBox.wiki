@@ -1,7 +1,10 @@
 This is what your BasePage must do:
-** Expose the IMessageBox to the descendents --it goes to the MasterPage to look for it ;)
-** Register to the component's events 
-** Expose the events of the component to the descendents
+
+Expose the IMessageBox to the descendents --it goes to the MasterPage to look for it ;)
+
+Register to the component's events 
+
+Expose the events of the component to the descendents
 
 
         /// <summary>
