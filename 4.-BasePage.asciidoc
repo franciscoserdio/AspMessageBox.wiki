@@ -1,4 +1,4 @@
-This is what your BasePage must do:
+This is what your BasePage must do (TestWeb/App_Code/BasePage.cs):
 
 
 . Expose the IMessageBox to the descendents --it goes to the MasterPage to look for it ;)
