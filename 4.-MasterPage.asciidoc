@@ -20,13 +20,13 @@ The MasterPage does the following:
     /// </summary>
     public event MessageBoxEventHandler ResponseMessageBox;
 
-. Handles the component events and forward them (to pages (System.Web.UI.Page), see 5 in this wiki)
+. Handles the component events and forward them to pages (System.Web.UI.Page), see 5 in this wiki
 
     /// <summary>
     /// Handles the OnResponse event of the ctlMessageBox control.
     /// </summary>
-    /// <param name="sender">La fuente del evento</param>
-    /// <param name="e">La instancia de <see cref="FW.UI.MessageBoxEventArgs"/> que contiene los datos del evento.</param>
+    /// <param name="sender">The source of the event.</param>
+    /// <param name="e">The <see cref="MessageBoxEventArgs"/> instance containing the event data.</param>
     protected void ctlMessageBox_OnResponse(object sender, MessageBoxEventArgs e)
     {
         if (null != this.ResponseMessageBox)
